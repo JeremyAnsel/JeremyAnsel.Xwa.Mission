@@ -115,6 +115,30 @@ references:
   commentId: F:JeremyAnsel.Xwa.Mission.TieAbortCondition.WarheadsOut
   fullName: JeremyAnsel.Xwa.Mission.TieAbortCondition.WarheadsOut
   nameWithType: TieAbortCondition.WarheadsOut
+- uid: JeremyAnsel.Xwa.Mission.TieAllegeance
+  name: TieAllegeance
+  href: api/JeremyAnsel.Xwa.Mission.TieAllegeance.html
+  commentId: T:JeremyAnsel.Xwa.Mission.TieAllegeance
+  fullName: JeremyAnsel.Xwa.Mission.TieAllegeance
+  nameWithType: TieAllegeance
+- uid: JeremyAnsel.Xwa.Mission.TieAllegeance.Friendly
+  name: Friendly
+  href: api/JeremyAnsel.Xwa.Mission.TieAllegeance.html#JeremyAnsel_Xwa_Mission_TieAllegeance_Friendly
+  commentId: F:JeremyAnsel.Xwa.Mission.TieAllegeance.Friendly
+  fullName: JeremyAnsel.Xwa.Mission.TieAllegeance.Friendly
+  nameWithType: TieAllegeance.Friendly
+- uid: JeremyAnsel.Xwa.Mission.TieAllegeance.Hostile
+  name: Hostile
+  href: api/JeremyAnsel.Xwa.Mission.TieAllegeance.html#JeremyAnsel_Xwa_Mission_TieAllegeance_Hostile
+  commentId: F:JeremyAnsel.Xwa.Mission.TieAllegeance.Hostile
+  fullName: JeremyAnsel.Xwa.Mission.TieAllegeance.Hostile
+  nameWithType: TieAllegeance.Hostile
+- uid: JeremyAnsel.Xwa.Mission.TieAllegeance.Neutral
+  name: Neutral
+  href: api/JeremyAnsel.Xwa.Mission.TieAllegeance.html#JeremyAnsel_Xwa_Mission_TieAllegeance_Neutral
+  commentId: F:JeremyAnsel.Xwa.Mission.TieAllegeance.Neutral
+  fullName: JeremyAnsel.Xwa.Mission.TieAllegeance.Neutral
+  nameWithType: TieAllegeance.Neutral
 - uid: JeremyAnsel.Xwa.Mission.TieAmount
   name: TieAmount
   href: api/JeremyAnsel.Xwa.Mission.TieAmount.html
