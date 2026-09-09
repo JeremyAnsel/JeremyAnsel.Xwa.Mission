@@ -7,7 +7,7 @@ public class TieTeam
     public TieTeam()
     {
         this.Unk010 = new byte[8];
-        this.TeamAllied = new byte[10];
+        this.TeamAllied = new TieAllegeance[10];
         this.MessageDelay = new byte[3];
         this.Unk1A5 = new byte[64];
     }
@@ -16,7 +16,7 @@ public class TieTeam
 
     public byte[] Unk010 { get; private set; }
 
-    public byte[] TeamAllied { get; private set; }
+    public TieAllegeance[] TeamAllied { get; private set; }
 
     public string PrimarySuccessMessage1 { get; set; } = string.Empty;
 
@@ -53,7 +53,7 @@ public class TieTeam
 
         for (int i = 0; i < team.TeamAllied.Length; i++)
         {
-            team.TeamAllied[i] = array[0x18 + i];
+            team.TeamAllied[i] = (TieAllegeance)array[0x18 + i];
         }
 
         team.PrimarySuccessMessage1 = array.ReadFixedLengthString(0x22, 64);
@@ -82,7 +82,7 @@ public class TieTeam
 
         for (int i = 0; i < this.TeamAllied.Length; i++)
         {
-            array[0x18 + i] = this.TeamAllied[i];
+            array[0x18 + i] = (byte)this.TeamAllied[i];
         }
 
         array.WriteFixedLengthString(0x22, this.PrimarySuccessMessage1, 64);
