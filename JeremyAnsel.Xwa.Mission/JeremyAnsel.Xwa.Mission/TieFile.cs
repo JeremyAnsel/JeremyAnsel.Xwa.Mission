@@ -23,6 +23,9 @@ public class TieFile
         this.OverrideStrings = new List<string[,]>(192);
         this.GlobalOverrideStrings = new string[10, 7, 4, 3];
         this.AIOverrideStrings = new string[192, 4, 4];
+
+        this.TieVersion = 0x12;
+        this.Header.BriefingCodeSizeType = 0x62;
     }
 
     public string FileName { get; private set; } = string.Empty;
@@ -35,7 +38,7 @@ public class TieFile
         }
     }
 
-    public short TieVersion { get; private set; }
+    public short TieVersion { get; set; }
 
     public TieHeader Header { get; set; } = new();
 
